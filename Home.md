@@ -197,3 +197,7 @@ asadmin deploy EjbCarRent-1.0-SNAPSHOT.war
 ![](https://pp.vk.me/c630731/v630731009/cb53/8Rzq-BZE1K0.jpg)
 ![](https://pp.vk.me/c630731/v630731009/cb53/8Rzq-BZE1K0.jpg)
 ![](https://pp.vk.me/c630731/v630731009/cb53/8Rzq-BZE1K0.jpg)
+![](https://pp.vk.me/c630731/v630731009/cb53/8Rzq-BZE1K0.jpg)
+![](https://pp.vk.me/c630731/v630731009/cb53/8Rzq-BZE1K0.jpg)
+![](https://pp.vk.me/c630731/v630731009/cb53/8Rzq-BZE1K0.jpg)
+![](https://pp.vk.me/c630731/v630731009/cb53/8Rzq-BZE1K0.jpg)
